@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Domino's Pizza</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 30px;
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav h1 {
+            color: #0066cc;
+            font-size: 24px;
+        }
+
+        nav div {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+        }
+
+        nav button {
+            background: #d32f2f;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Top Section */
+        .order-section {
+            padding: 40px 30px;
+        }
+
+        .order-section h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        .order-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .pizza-card {
+            background: #d32f2f;
+            padding: 30px;
+            text-align: center;
+            color: white;
+        }
+
+        .pizza-card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 8px solid white;
+            margin-bottom: 15px;
+        }
+
+        .pizza-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .pizza-card p {
+            font-size: 13px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .pizza-card button {
+            background: white;
+            color: #333;
+            border: none;
+            padding: 8px 25px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* Mid Section */
+        .explore-section {
+            padding: 40px 30px;
+            background: white;
+        }
+
+        .explore-section h2 {
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        .explore-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .explore-card {
+            border: 1px solid #ddd;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .explore-card svg {
+            width: 60px;
+            height: 60px;
+            margin-bottom: 15px;
+        }
+
+        .explore-card h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .explore-card p {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .explore-card a {
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        /* Bottom Section */
+        .unlock-section {
+            display: flex;
+            padding: 60px 30px;
+            background: #e8f4f8;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .unlock-section img {
+            width: 200px;
+        }
+
+        .unlock-content {
+            flex: 1;
+        }
+
+        .unlock-content h2 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .unlock-content p {
+            margin-bottom: 20px;
+            color: #666;
+        }
+
+        .app-buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .app-buttons img {
+            width: 140px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <h1>Domino's Pizza</h1>
+        <div>
+            <a href="#">OUR MENU</a>
+            <a href="#">DOMINO'S STORES</a>
+            <a href="#">GIFT CARD</a>
+            <a href="#">CORPORATE ENQUIRY</a>
+            <a href="#">CONTACT</a>
+            <button>Download App</button>
+        </div>
+    </nav>
+
+    <!-- Top Section - Order -->
+    <section class="order-section">
+        <h2>Order</h2>
+        <div class="order-grid">
+            <div class="pizza-card">
+                <img src="https://via.placeholder.com/150/90EE90/FFFFFF?text=Veg" alt="Veg Pizza">
+                <h3>VEG PIZZA</h3>
+                <p>A delight for veggie lovers! Choose from our wide range of delicious vegetarian pizzas, it's softer and tastier</p>
+                <button>VIEW ALL</button>
+            </div>
+            <div class="pizza-card">
+                <img src="https://via.placeholder.com/150/CD853F/FFFFFF?text=Menu" alt="Our Menu">
+                <h3>OUR MENU</h3>
+                <p>Indulge into mouth-watering taste of Pizza mania range, perfect answer to all your food cravings</p>
+                <button>VIEW ALL</button>
+            </div>
+            <div class="pizza-card">
+                <img src="https://via.placeholder.com/150/8B4513/FFFFFF?text=Menu" alt="Our Menu">
+                <h3>OUR MENU</h3>
+                <p>Choose your favourite non-veg pizzas from the Domino's Pizza menu. Get fresh non-veg pizza with your choice of crusts & toppings</p>
+                <button>VIEW ALL</button>
+            </div>
+            <div class="pizza-card">
+                <img src="https://via.placeholder.com/150/8B4513/FFFFFF?text=Menu" alt="Our Menu">
+                <h3>OUR MENU</h3>
+                <p>Choose your favourite non-veg pizzas from the Domino's Pizza menu. Get fresh non-veg pizza with your choice of crusts & toppings</p>
+                <button>VIEW ALL</button>
+            </div>
+            <div class="pizza-card">
+                <img src="https://via.placeholder.com/150/90EE90/FFFFFF?text=Veg" alt="Veg Pizza">
+                <h3>VEG PIZZA</h3>
+                <p>A delight for veggie lovers! Choose from our wide range of delicious vegetarian pizzas, it's softer and tastier</p>
+                <button>VIEW ALL</button>
+            </div>
+            <div class="pizza-card">
+                <img src="https://via.placeholder.com/150/CD853F/FFFFFF?text=Menu" alt="Our Menu">
+                <h3>OUR MENU</h3>
+                <p>Indulge into mouth-watering taste of Pizza mania range, perfect answer to all your food cravings</p>
+                <button>VIEW ALL</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mid Section - Explore -->
+    <section class="explore-section">
+        <h2>Explore</h2>
+        <div class="explore-grid">
+            <div class="explore-card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <path d="M3 9h18"/>
+                    <path d="M9 21V9"/>
+                </svg>
+                <h3>OUR MENU</h3>
+                <p>Explore our range of delicious Pizzas, delivered in 30 minutes</p>
+                <a href="#">DISCOVER PIZZA</a>
+            </div>
+            <div class="explore-card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                    <polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+                <h3>OUR MENU</h3>
+                <p>Explore our range of delicious Pizzas, delivered in 30 minutes</p>
+                <a href="#">DISCOVER PIZZA</a>
+            </div>
+            <div class="explore-card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M12 6v6l4 2"/>
+                </svg>
+                <h3>OUR MENU</h3>
+                <p>Explore our range of delicious Pizzas, delivered in 30 minutes</p>
+                <a href="#">DISCOVER PIZZA</a>
+            </div>
+            <div class="explore-card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                    <line x1="9" y1="9" x2="9.01" y2="9"/>
+                    <line x1="15" y1="9" x2="15.01" y2="9"/>
+                </svg>
+                <h3>OUR MENU</h3>
+                <p>Explore our range of delicious Pizzas, delivered in 30 minutes</p>
+                <a href="#">DISCOVER PIZZA</a>
+            </div>
+            <div class="explore-card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <path d="M3 9h18"/>
+                    <path d="M9 21V9"/>
+                </svg>
+                <h3>OUR MENU</h3>
+                <p>Explore our range of delicious Pizzas, delivered in 30 minutes</p>
+                <a href="#">DISCOVER PIZZA</a>
+            </div>
+            <div class="explore-card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                    <polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+                <h3>OUR MENU</h3>
+                <p>Explore our range of delicious Pizzas, delivered in 30 minutes</p>
+                <a href="#">DISCOVER PIZZA</a>
+            </div>
+            <div class="explore-card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M12 6v6l4 2"/>
+                </svg>
+                <h3>OUR MENU</h3>
+                <p>Explore our range of delicious Pizzas, delivered in 30 minutes</p>
+                <a href="#">DISCOVER PIZZA</a>
+            </div>
+            <div class="explore-card">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                    <line x1="9" y1="9" x2="9.01" y2="9"/>
+                    <line x1="15" y1="9" x2="15.01" y2="9"/>
+                </svg>
+                <h3>OUR MENU</h3>
+                <p>Explore our range of delicious Pizzas, delivered in 30 minutes</p>
+                <a href="#">DISCOVER PIZZA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Section - Unlock Offers -->
+    <section class="unlock-section">
+        <img src="https://via.placeholder.com/200x400/4285F4/FFFFFF?text=Phone" alt="Mobile App">
+        <div class="unlock-content">
+            <h2>Unlock Exclusive Offers</h2>
+            <p>For lightning fast ordering experience download the Domino's app</p>
+            <div class="app-buttons">
+                <img src="https://via.placeholder.com/140x45/000000/FFFFFF?text=Google+Play" alt="Get it on Google Play">
+                <img src="https://via.placeholder.com/140x45/000000/FFFFFF?text=App+Store" alt="Download on App Store">
+            </div>
+        </div>
+    </section>
+</body>
+</html>
+                
